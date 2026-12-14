@@ -1,0 +1,72 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Daily Tasks</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <section class="task-input">
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                    maxlength="100"
+                    required
+                >
+                <button type="submit" id="addButton">+ Add Task</button>
+            </form>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h2 id="totalCount">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="summary-card">
+                <h2 id="activeCount">0</h2>
+                <p>Active</p>
+            </div>
+
+            <div class="summary-card">
+                <h2 id="completedCount">0</h2>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <section class="task-section">
+
+            <div class="filter-buttons">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="active">Active</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">No tasks yet. Add your first task!</p>
+
+        </section>
+
+        <footer>
+            <p>Stay focused. Stay productive.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
